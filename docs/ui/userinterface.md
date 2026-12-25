@@ -22,12 +22,12 @@ This streamlined experience ensures ease of use across platforms, so once you're
 
 The application's user interface consists of the following main areas:
 
-1. **[Left Drawer](#left-drawer)** - Open the [location manager](/ui/locations/) or [tag library](/ui/taglibrary/) and access other important app functionalities like [settings](/ui/settings).
+1. **[Left Drawer](#left-area)** - Open the [location manager](/ui/locations/) or [tag library](/ui/taglibrary/) and access other important app functionalities like [settings](/ui/settings).
 2. **[Navigation and Search](#navigation-and-search)** - Use this area to search, switch locations, or navigate to parent folders.
 3. **[Browsing Area](/browsing-files)** - The central section for browsing files and folders using various **perspectives**.
 4. **[Common Actions Area](#preview-area)** - Access actions for the currently opened file or folder.
 5. **[File](/files/#file-details) / [Folder](/folders/#folder-properties) Properties** - View the properties of the opened file or folder.
-6. **[File Preview](#file-preview)** - Preview and/or edit the current file here.
+6. **[File Preview](#preview-area)** - Preview and/or edit the current file here.
 
 ## Left Area
 
@@ -60,7 +60,7 @@ The file browsing area displays files from the active folder in various views (l
     showCaption
   />
 
-- **(1)** - Toggles the [left drawer](#left-drawer).
+- **(1)** - Toggles the [left drawer](#left-area).
 - **(2)** - The toolbar of the current [perspective](/browsing-files).
 - **(3)** - Navigate to the previous file or folder.
 - **(4)** - Opens [search](/search).

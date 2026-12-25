@@ -81,7 +81,7 @@ The markdown extraction mode is marked as experimental. Results may vary dependi
 
 Available only on Chromium-based browsers (Chrome, Edge, Brave, Opera), the `Save Complete Page` button saves the webpage in MHTML format, preserving the original design as much as possible.
 
-On some browsers, MHTML saving is not enabled by default. Learn how to activate it [here](#enabling-the-saving-of-webpages-as-mhtml).
+On some browsers, MHTML saving is not enabled by default. Learn how to activate it [here](#enabling-webpage-saving-as-mhtml).
 
 MHTML files are natively supported by Chrome, Edge, and Internet Explorer. TagSpaces includes an integrated [MHTML viewer](/extensions/mhtml-viewer/).
 

@@ -83,7 +83,7 @@ const sidebars = {
         {
           type: "link",
           label: "Tagging with Timestamps",
-          href: "/ui/taglibrary/#custom-timestamp-tagging",
+          href: "/ui/taglibrary/#date-and-time-tagging",
         },
         {
           type: "link",

@@ -224,7 +224,7 @@ You can configure **ignore patterns** in the advanced area of location propertie
 
 <ProFeature />
 
-Choosing the tagging method for all locations at once is limiting and kind of inconvenient. Some locations contain files which do not have to be [renamed](/tagging/#file-tagging-based-on-filenames) for various reasons and here the [sidecar tagging](/tagging/#file-tagging-with-sidecar-file) was the recommended way. On the other hand, there are locations with files where the renaming of the file is not problematic and is even wanted since it sticks the tags to file more robustly. That's why we have introduced the ability to set the tagging method per location. This setting is available in the advanced area of the location's properties.
+Choosing the tagging method for all locations at once is limiting and kind of inconvenient. Some locations contain files which do not have to be [renamed](/tagging/#storing-tags-in-file-names) for various reasons and here the [sidecar tagging](/tagging/#storing-tags-in-sidecar-files) was the recommended way. On the other hand, there are locations with files where the renaming of the file is not problematic and is even wanted since it sticks the tags to file more robustly. That's why we have introduced the ability to set the tagging method per location. This setting is available in the advanced area of the location's properties.
 
 <CenteredImage
     caption="Set file tagging method per location"
@@ -257,7 +257,7 @@ The format of the location's export is described in this [section](/dev/external
 
 Locations in TagSpaces have internal identifiers. You can assign custom location IDs to locations in different environments (e.g., between computers) to keep paths consistent. This feature is particularly useful for cloud-based locations with shared folders.
 
-If the locations have the same internal ID on all TagSpaces instances, you will be able to use the [internal sharing](/sharing#internal-sharing-for-files-and-folders) of files and folders with your peers.
+If the locations have the same internal ID on all TagSpaces instances, you will be able to use the [internal sharing](/sharing#internal-sharing-links) of files and folders with your peers.
 
 :::info
 If you create a new location to a folder (e.g. synced with Dropbox or from network share drive), which was already used as a location in TagSpaces, the application will try to find the [location ID](/dev/metafileformats#folder-meta-description-format) and it will use it in this installation .

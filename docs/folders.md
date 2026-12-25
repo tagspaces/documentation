@@ -71,11 +71,11 @@ The folder properties section is similar to the file properties area.
 - **(5) Date modified** - Shows the last modified date and time of the folder.
 - **(6) Size** - Displays the calculated size of the folder, including subfolders. This feature is unavailable on object storage locations.
 - **(7) Path** - Shows the complete folder path. For object storage locations, a cloud icon is shown instead of a suitcase. Clicking **MOVE** opens a dialog to move or copy the folder.
-- **(8) Sharing link** - Shows the internal sharing [link](/sharing#internal-sharing-for-files-and-folders). Clicking **COPY** copies the link to your clipboard for sharing with others or other TagSpaces installations.
+- **(8) Sharing link** - Shows the internal sharing [link](/sharing#internal-sharing-links). Clicking **COPY** copies the link to your clipboard for sharing with others or other TagSpaces installations.
 - **(9) [Default folder perspective](#default-folder-perspective)** <ProFeature /> - Lets you specify the default perspective for this folder.
 - **(10) [Background color](#folder-background)** <ProFeature /> - Displays the folder's background color. Clicking the color area opens a dialog to change the folder's color.
 - **(11) [Thumbnail](#folder-thumbnail)** <ProFeature /> - Displays the folder's current thumbnail. Clicking **CHANGE** opens a dialog to select a new thumbnail.
-- **(12) [Background Image](#folder-wallpaper)** <ProFeature /> - Shows a preview of the folder's wallpaper. Clicking **CHANGE** allows you to choose a new wallpaper.
+- **(12) [Background Image](#folder-background-image)** <ProFeature /> - Shows a preview of the folder's wallpaper. Clicking **CHANGE** allows you to choose a new wallpaper.
 - **(13) [Entry ID](/linking)** - the folder identifier used for internal TagSpaces links.
 
 ### Default Folder Perspective

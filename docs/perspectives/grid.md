@@ -98,7 +98,7 @@ The toolbar at the top of the perspective provides quick access to common action
   :::
 
 - **Tags** – Manage tags for one or multiple selected entries  
-  See [Tag Operations on Multiple Entries](/tagging#tag-operations-on-many-entries).
+  See [Tag Operations on Multiple Entries](/tagging#tag-operations-on-multiple-entries).
 - **Copy / Move Entries** – Opens the dialog for copying or moving selected files and folders
 
 <CenteredImage
@@ -140,7 +140,7 @@ Available actions include:
 - **Delete File** - Opens a deletion confirmation dialog.
 - **Use as Thumbnail for Current Folder** - Sets the file’s thumbnail as the folder thumbnail.
 - **Use as Background Image** – Will show only if the selected files is an image, and will set this image as background for the current folder.
-- **Copy Sharing Link** - Copies an internal [sharing link](/sharing/#internal-sharing-for-files-and-folders) for the file in the clipboard.
+- **Copy Sharing Link** - Copies an internal [sharing link](/sharing/#internal-sharing-links) for the file in the clipboard.
 - **Download File** - will initiate the downloading of the file.
 - **File Details** – Shows properties in the preview area
 

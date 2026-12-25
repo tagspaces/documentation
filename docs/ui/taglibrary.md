@@ -19,7 +19,7 @@ The **Tag Library** in TagSpaces allows you to manage and organize tags, which y
     showCaption
   />
 
-The tag library has its own [context menu](#tag-library-context-menu), which can be started by clicking the three dot icon on right of (2). The area marked with (3) represents a single [tag group](#tag-groups). On the top of (3) there is a three dot icon which will open the [context menu](#tag-group-context-menu) of this tag group. (4) show a collapse tag group. Every tag group can be collapsed by clicking on the arrow icon in front of the tag group's name. (5) shows a special tag group used for automatically collecting new tags used in the application. (6) shows a single tag. Every tag has its own three dot icon, which will open its [context menu](#tag-context-menu)
+The tag library has its own [context menu](#tag-library-operations), which can be started by clicking the three dot icon on right of (2). The area marked with (3) represents a single [tag group](#tag-groups). On the top of (3) there is a three dot icon which will open the [context menu](#tag-group-operations) of this tag group. (4) show a collapse tag group. Every tag group can be collapsed by clicking on the arrow icon in front of the tag group's name. (5) shows a special tag group used for automatically collecting new tags used in the application. (6) shows a single tag. Every tag has its own three dot icon, which will open its [context menu](#tag-context-menus)
 
 ## Tags
 
@@ -178,7 +178,7 @@ When accessing a tag's context menu from the **file browsing area** (the main ar
 ![](/media/tag-operations-dialog-2.png) -->
 
 :::info
-Editing a tag's name or deleting it from the library affects only the library itself. Tags already applied to files will remain unchanged. However, if you change a tag's color in the library, the color will update on all files using that tag. This is because TagSpaces embeds tags into filenames. Learn more about [file tagging based on filenames](/tagging#file-tagging-based-on-filenames).
+Editing a tag's name or deleting it from the library affects only the library itself. Tags already applied to files will remain unchanged. However, if you change a tag's color in the library, the color will update on all files using that tag. This is because TagSpaces embeds tags into filenames. Learn more about [file tagging based on filenames](/tagging#storing-tags-in-file-names).
 :::
 
 ## Smart tags

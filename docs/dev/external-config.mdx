@@ -819,24 +819,31 @@ window.ExtSupportedFileTypes = [
 
 ## User interface tweaks
 
-### Show vertical panel on startup (deprecated)
+### Show vertical panel on startup
+
+Defines which panel of the [left drawer](/ui/userinterface/#left-area) is opened when the application starts. Users can still switch to another panel and open or close the drawer.
 
 <Tabs groupId="config">
   <TabItem value="js" label="extconfig.js">
 ```js
-window.ExtDefaultVerticalPanel = "none";
+window.ExtDefaultVerticalPanel = "taglibrary";
 ```
   </TabItem>
   <TabItem value="json" label="extconfig.json">
 ```json
 {
-  "ExtDefaultVerticalPanel": "none"
+  "ExtDefaultVerticalPanel": "taglibrary"
 }
 ```
   </TabItem>
 </Tabs>
 
-Possible values: `none`, `taglibrary`, `locations`
+Possible values:
+
+- `locations` - opens the [location manager](/ui/locations/), this is the default value
+- `taglibrary` - opens the [tag library](/ui/taglibrary/)
+- `search` - opens the [Quick Access](/quick-access) panel
+- `none` - starts with a closed left drawer
 
 ### Show welcome panel
 
